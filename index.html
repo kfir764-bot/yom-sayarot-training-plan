@@ -386,11 +386,51 @@ footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
 .ad-close{position:absolute;top:10px;inset-inline-end:10px;width:44px;height:44px;border:0;border-radius:50%;
   background:var(--surface2);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
 .ad-small{font-size:13px;text-align:center;margin-top:12px!important}
+.ext-ad{margin-top:22px;text-align:center}
+.ext-ad .ad-label{display:block;font-size:11.5px;font-weight:700;letter-spacing:.4px;color:var(--muted);margin-bottom:6px}
+.sponsor{background:var(--surface);border:1.5px dashed var(--line);border-radius:16px;padding:20px 22px}
+.sponsor h2{margin:0 0 6px;font-size:19px;font-weight:900;line-height:1.35}
+.sponsor p{margin:0 auto 14px;max-width:520px;color:var(--muted);font-size:15px}
+.sponsor a{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:999px;
+  border:2px solid var(--accent);color:var(--accent);font-weight:800;font-size:15px;text-decoration:none}
+.sponsor a:hover{background:var(--chip)}
+.sponsor.compact{padding:14px 18px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:center}
+.sponsor.compact p{margin:0;font-size:14.5px}
+.sponsor.compact a{min-height:44px;padding:8px 18px;font-size:14px}
+.info .ext-ad{margin-top:0}
+.guide{border-top:1px solid var(--line);padding-top:6px;margin-top:14px}
+.guide:first-of-type{border-top:0;margin-top:4px;padding-top:0}
+.guide ul.tight{color:var(--muted)}
+.guide ul.tight strong{color:var(--ink)}
+.legal p,.legal li{color:var(--muted)}
+.legal strong{color:var(--ink)}
+.legal ul.tight{margin:6px 0}
+.site-nav{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin:0 0 10px}
+.site-nav a{color:var(--accent);font-weight:700;font-size:14px;text-decoration:none;padding:6px 2px}
+.site-nav a:hover{text-decoration:underline}
 @media print{
-  .step,.generate,.upgrade,.offers-wrap,.info,.sticky-wa,.ad-overlay,.hero-actions{display:none!important}
+  .step,.generate,.upgrade,.offers-wrap,.info,.sticky-wa,.ad-overlay,.hero-actions,.ext-ad{display:none!important}
   body{background:#fff} details.week{break-inside:avoid}
 }
 </style>
+<!--
+  ============================================================
+  פרסומות חיצוניות (Google AdSense) — הוראות לבעל האתר
+  ============================================================
+  כרגע אין חשבון פרסום מחובר, ולכן לא נטען כאן שום קוד פרסום
+  ולא מוצגת שום פרסומת מזויפת. במקומות הפרסומת מוצג בינתיים
+  כרטיס חסות של האתר עצמו (פנייה למפרסמים בוואטסאפ).
+
+  כשיהיה חשבון AdSense מאושר ו-publisher ID (בפורמט ca-pub-XXXXXXXXXXXXXXXX):
+  1. הדביקו כאן, בתוך ה-head, את קוד ה-AdSense שהחשבון נותן
+     (טעינת adsbygoogle.js עם client=ca-pub-XXXXXXXXXXXXXXXX).
+  2. בכל מקום פרסומת בעמוד (חפשו "AD SLOT") החליפו את כרטיס החסות
+     בקוד היחידה מהחשבון: תגית <ins class="adsbygoogle" ...> עם
+     data-ad-client ו-data-ad-slot האמיתיים, ואחריה סקריפט ה-push.
+  3. השאירו את התווית "פרסומת" מעל כל יחידה, ובדקו בנייד שהפרסומת
+     לא מכסה כפתורים ולא דוחפת את התוכנית.
+  ============================================================
+-->
 </head>
 <body>
 <main class="wrap">
@@ -498,6 +538,23 @@ footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
 
   <div class="out" id="out" aria-live="polite"></div>
 
+  <!--
+    AD SLOT 1 — מקום פרסומת חיצונית, אחרי המחולל ולפני אזור המחירים.
+    כשיהיה AdSense מאושר: החליפו את כרטיס החסות שבתוך ה-div הבא
+    בקוד היחידה מהחשבון (<ins class="adsbygoogle" data-ad-client="ca-pub-..."
+    data-ad-slot="..." data-ad-format="auto" data-full-width-responsive="true">)
+    ובסקריפט ה-push שאחריו, והשאירו את התווית "פרסומת" מעליה.
+    עד אז מוצג כאן כרטיס חסות של האתר עצמו — זו לא פרסומת של רשת חיצונית.
+  -->
+  <aside class="ext-ad" aria-label="פרסומת">
+    <span class="ad-label">פרסומת</span>
+    <div class="sponsor">
+      <h2>רוצה לפרסם כאן לקהל שמתכונן ליום סיירות ולריצות?</h2>
+      <p>האתר מגיע לאנשים שמתאמנים ברצינות: מתכוננים ליום סיירות, משפרים ריצת 1,000 / 5,000 / 10,000 מטר ומחפשים ציוד, אימונים ותזונה. מקום החסות הזה פנוי למפרסם מתאים.</p>
+      <a href="https://wa.me/972555694082?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A4%D7%A8%D7%A1%D7%9D%20%D7%91%D7%90%D7%AA%D7%A8%20%D7%9E%D7%97%D7%95%D7%9C%D7%9C%20%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%95%D7%AA%20%D7%94%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D%20%D7%9C%D7%A7%D7%94%D7%9C%20%D7%A9%D7%9E%D7%AA%D7%9B%D7%95%D7%A0%D7%9F%20%D7%9C%D7%99%D7%95%D7%9D%20%D7%A1%D7%99%D7%99%D7%A8%D7%95%D7%AA%20%D7%95%D7%9C%D7%A8%D7%99%D7%A6%D7%95%D7%AA.%20%D7%90%D7%A4%D7%A9%D7%A8%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A4%D7%A8%D7%A1%D7%95%D7%9D%20%D7%95%D7%97%D7%A1%D7%95%D7%AA%3F" target="_blank" rel="noopener">דבר איתנו בוואטסאפ על פרסום</a>
+    </div>
+  </aside>
+
   <div class="info">
     <section class="panel" id="pricing" aria-labelledby="pricingTitle">
       <h2 id="pricingTitle">חינם, בדיקה אישית או פרימיום?</h2>
@@ -539,11 +596,70 @@ footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
       <p style="margin-top:14px">מכיר מישהו שמתכונן ליום סיירות או למירוץ? <a href="https://wa.me/?text=%D7%9E%D7%A6%D7%90%D7%AA%D7%99%20%D7%9E%D7%97%D7%95%D7%9C%D7%9C%20%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%95%D7%AA%20%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D%20%D7%97%D7%99%D7%A0%D7%9E%D7%99%20%D7%9C%D7%99%D7%95%D7%9D%20%D7%A1%D7%99%D7%99%D7%A8%D7%95%D7%AA%20%D7%95%D7%9C%D7%A8%D7%99%D7%A6%D7%AA%201%2C000%20/%205%2C000%20/%2010%2C000%20%D7%9E%D7%98%D7%A8.%20%D7%A2%D7%95%D7%A0%D7%99%D7%9D%20%D7%A2%D7%9C%204%20%D7%A9%D7%90%D7%9C%D7%95%D7%AA%20%D7%95%D7%9E%D7%A7%D7%91%D7%9C%D7%99%D7%9D%20%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA%20%D7%A9%D7%91%D7%95%D7%A2%D6%BE%D7%90%D7%97%D7%A8%D6%BE%D7%A9%D7%91%D7%95%D7%A2%3A%20https%3A//muse.ai/s/mkhvll-tvknyvt-ymvnym-fxf6xuixlcixexixf/h0beJ-RkCZ-_O0zl62oG2LIcF3hB9dc3lu7eYEqegNU" target="_blank" rel="noopener">שלח לו את האתר בוואטסאפ</a> — התוכנית חינם גם בשבילו.</p>
     </section>
 
-    <section class="panel" aria-labelledby="aboutTitle">
+    <section class="panel" id="about" aria-labelledby="aboutTitle">
       <h2 id="aboutTitle">מה הכלי עושה ולמי הוא מתאים?</h2>
       <p><strong>מחולל תוכניות האימונים</strong> בונה תוכנית אימונים אישית בעברית בלי צורך בידע מקצועי. הוא מתאים למי שמתכונן <strong>ליום סיירות</strong> וצריך לשלב ריצה, שק חול, זחילות ואלונקה, ולמי שרוצה <strong>לשפר ריצת 1,000, 5,000 או 10,000 מטר</strong> — ממתחילים שרצים מדי פעם ועד רצים מנוסים.</p>
       <p>מזינים את הרמה, הזמן הנוכחי (אפשר גם בלי למדוד), מספר ימי האימון בשבוע והזמן שנותר עד היעד. התוכנית כוללת קצבי ריצה אישיים, שבוע טיפוסי, פירוט שבוע־אחר־שבוע ל־6 עד 16 שבועות, אימוני כוח ובטן, שבוע קל כל שבוע רביעי והורדת עומס לפני היעד. את התוכנית אפשר להוריד כקובץ או להעתיק.</p>
+      <h3>אודות האתר</h3>
+      <p>האתר נבנה כדי לתת לכל אחד נקודת פתיחה מסודרת לאימונים, בעברית פשוטה ובלי לשלם מראש: תוכנית חינמית שמותאמת לרמה ולזמן שיש לכם, מדריכים קצרים שמסבירים את העקרונות מאחורי התוכנית, ואפשרות להוסיף בדיקה אישית או מדריך מלא ב־PDF למי שרוצה ליווי צמוד יותר. המחולל עצמו חינמי ופתוח לכולם, בלי הרשמה.</p>
     </section>
+
+
+    <section class="panel" id="guides" aria-labelledby="guidesTitle">
+      <h2 id="guidesTitle">מדריכים קצרים: איך מתאמנים נכון</h2>
+      <p>שלושה מדריכים מעשיים שמסבירים את העקרונות שמאחורי התוכניות במחולל. קראו את המדריך שמתאים למטרה שלכם, ואז בנו תוכנית אישית למעלה.</p>
+
+      <article class="guide">
+        <h3>הכנה ליום סיירות: מה באמת צריך לאמן?</h3>
+        <p>יום סיירות לא בודק רק ריצה. הוא בודק שילוב של סיבולת ריצה, כוח בחול, ויכולת להמשיך לעבוד כשכבר קשה: ריצת 3,000 מטר, סיבובים עם שק חול על השכמות, זחילות, ספרינטים קצרים ואלונקה. לכן הכנה טובה בונה שלושה דברים במקביל, בלי להזניח אף אחד מהם.</p>
+        <ul class="tight">
+          <li><strong>בסיס ריצה:</strong> רוב השיפור ב־3,000 מגיע מריצות קלות בנפח קבוע, בתוספת אימון איכות אחד בשבוע — אינטרוולים או ריצה בקצב בינוני־קשה. מי שרץ רק מהר וקצר נתקע מהר וגם נפצע יותר.</li>
+          <li><strong>עבודה בחול:</strong> פעם בשבוע, אם יש גישה לדיונה או לחול רך: סיבובים עם שק, זחילות וספרינטים, עם מנוחות מסודרות בין מקצים. מתחילים בנפח קטן ומעלים בהדרגה — החול מעמיס על שוקיים, קרסוליים וגב יותר ממה שמרגישים באימון עצמו.</li>
+          <li><strong>כוח ובטן:</strong> מתח, שכיבות סמיכה, מקבילים ובטן במשקל גוף. לא צריך חדר כושר; צריך עקביות. שני אימוני כוח קצרים בשבוע מספיקים לרוב המתכוננים.</li>
+          <li><strong>התאוששות:</strong> שינה, אוכל מספיק ושבוע קל כל שבוע רביעי. ההתקדמות קורה במנוחה, לא רק באימון.</li>
+        </ul>
+        <p>טעות נפוצה היא להתאמן כל יום בעצימות מלאה ״כמו ביום עצמו״. ביום הסיירות צריך להגיע רעננים, ולכן בשבוע האחרון מורידים עומס: ריצות קצרות וקלות, שינה טובה, בלי ניסויים חדשים בציוד או באוכל. המחולל בונה את כל זה לפי הרמה ומספר ימי האימון שלכם, כולל הורדת עומס לפני היעד.</p>
+      </article>
+
+      <article class="guide">
+        <h3>איך משפרים ריצת 5,000 מטר?</h3>
+        <p>ריצת 5,000 היא שילוב של מהירות וסיבולת: צריך לרוץ מהר, אבל להחזיק את הקצב כ־20 דקות ויותר. התוכנית שעובדת לרוב האנשים פשוטה למדי, והסוד הוא בעקביות לאורך 6 עד 12 שבועות, לא באימון אחד קשה במיוחד.</p>
+        <ul class="tight">
+          <li><strong>ריצות קלות:</strong> רוב הקילומטרים בשבוע בקצב שבו אפשר לדבר במשפטים. זה בונה את הבסיס האירובי שמאפשר להחזיק קצב מהיר לאורך זמן.</li>
+          <li><strong>אימון איכות אחד:</strong> חזרות של 800–1,000 מטר בקצב קרוב לקצב היעד ב־5,000, עם ריצה קלה בין החזרות. מתחילים מ־4 חזרות ומעלים בהדרגה.</li>
+          <li><strong>ריצת קצב:</strong> 15–25 דקות בקצב בינוני־קשה, כזה שמרגיש ״קשה אבל נשלט״. זה האימון שמלמד את הגוף לרוץ מהר בלי להתפרק.</li>
+          <li><strong>ריצה ארוכה אחת:</strong> הארוכה בשבוע, בקצב קל. היא לא צריכה להיות מהירה — היא צריכה להיות קבועה.</li>
+        </ul>
+        <p>שני כללים ששומרים על ההתקדמות: מעלים נפח בהדרגה (לא קופצים בבת אחת), וכל שבוע רביעי הוא שבוע קל. ביום המבחן עצמו, פתיחה מהירה מדי היא הטעות היקרה ביותר — עדיף להתחיל מעט מתחת לקצב היעד ולהגביר בחצי השני. הזינו במחולל את הזמן הנוכחי שלכם ותקבלו קצבים אישיים לכל סוג אימון.</p>
+      </article>
+
+      <article class="guide">
+        <h3>איך משפרים ריצת 10,000 מטר?</h3>
+        <p>ב־10,000 מטר המנוע הוא נפח שבועי וסבלנות. הקצב איטי יותר מ־5,000, אבל צריך להחזיק אותו כ־40 דקות ויותר, ולכן הבסיס האירובי חשוב עוד יותר מהמהירות הגולמית. תוכנית טובה נבנית על 8 עד 16 שבועות, עם עלייה הדרגתית ושבועות קלים בדרך.</p>
+        <ul class="tight">
+          <li><strong>נפח שבועי:</strong> בונים בהדרגה את סך הקילומטרים, כשרובם בקצב קל. קפיצה חדה בנפח היא הדרך המהירה לכאבי שוקיים וברכיים.</li>
+          <li><strong>ריצה ארוכה:</strong> פעם בשבוע, הארוכה ביותר, בקצב שיחה. היא בונה את היכולת להישאר יעילים גם כשהרגליים עייפות.</li>
+          <li><strong>קצב סף:</strong> קטעים בקצב בינוני־קשה (למשל 3 × 8 דקות עם ריצה קלה ביניהם) מעלים את הקצב שאפשר להחזיק לאורך זמן בלי להצטבר עייפות מהר מדי.</li>
+          <li><strong>קצת מהירות:</strong> חזרות קצרות או עליות פעם בשבוע שומרות על רגליים מהירות ועל צעד יעיל, גם במרחק ארוך.</li>
+        </ul>
+        <p>בתזונה ובהתאוששות אין קסמים: לאכול מספיק בימים של אימונים ארוכים, לישון טוב, ולא לדלג על שבועות קלים. במירוץ עצמו מחלקים את הדרך לשלושה חלקים — פתיחה נשלטת, אמצע יציב בקצב היעד, וסיום חזק כשנשאר כוח. המחולל מחשב לכם קצבים לפי הזמן הנוכחי ומסדר את השבועות כך שהעומס עולה בהדרגה עד שבוע היעד.</p>
+      </article>
+    </section>
+
+    <!--
+      AD SLOT 2 — מקום פרסומת חיצונית, לפני השאלות הנפוצות.
+      כשיהיה AdSense מאושר: החליפו את שורת החסות שבתוך ה-div הבא
+      בקוד היחידה מהחשבון (<ins class="adsbygoogle" data-ad-client="ca-pub-..."
+      data-ad-slot="..." data-ad-format="auto" data-full-width-responsive="true">)
+      ובסקריפט ה-push שאחריו, והשאירו את התווית "פרסומת" מעליה.
+    -->
+    <aside class="ext-ad" aria-label="פרסומת">
+      <span class="ad-label">פרסומת</span>
+      <div class="sponsor compact">
+        <p><strong>מפרסמים?</strong> רוצה לפרסם כאן לקהל שמתכונן ליום סיירות ולריצות?</p>
+        <a href="https://wa.me/972555694082?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A4%D7%A8%D7%A1%D7%9D%20%D7%91%D7%90%D7%AA%D7%A8%20%D7%9E%D7%97%D7%95%D7%9C%D7%9C%20%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%95%D7%AA%20%D7%94%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D%20%D7%9C%D7%A7%D7%94%D7%9C%20%D7%A9%D7%9E%D7%AA%D7%9B%D7%95%D7%A0%D7%9F%20%D7%9C%D7%99%D7%95%D7%9D%20%D7%A1%D7%99%D7%99%D7%A8%D7%95%D7%AA%20%D7%95%D7%9C%D7%A8%D7%99%D7%A6%D7%95%D7%AA.%20%D7%90%D7%A4%D7%A9%D7%A8%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A4%D7%A8%D7%A1%D7%95%D7%9D%20%D7%95%D7%97%D7%A1%D7%95%D7%AA%3F" target="_blank" rel="noopener">דבר איתנו בוואטסאפ</a>
+      </div>
+    </aside>
 
     <section class="panel" aria-labelledby="faqTitle">
       <h2 id="faqTitle">שאלות נפוצות</h2>
@@ -581,9 +697,52 @@ footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
       <h3>החבילה מבטיחה לעבור את יום הסיירות או להגיע לזמן מסוים?</h3>
       <p>לא. אף תוכנית לא יכולה להבטיח מעבר מיון או תוצאה במירוץ — זה תלוי גם בעבודה שלך, ביום עצמו ובגורמים שלא בשליטתנו. מה שכן מקבלים הוא תוכנית מסודרת, מדריך מלא ובדיקה אישית, כדי להגיע מוכן ככל האפשר.</p>
     </section>
+
+    <section class="panel legal" id="contact" aria-labelledby="contactTitle">
+      <h2 id="contactTitle">יצירת קשר</h2>
+      <p>שאלה על התוכנית, על חבילת הפרימיום, על פרסום באתר או כל דבר אחר? הדרך המהירה היא וואטסאפ למספר <span class="num">055-569-4082</span>. בשבת ובשעות הלילה המענה עשוי להתעכב לבוקר שאחרי.</p>
+      <div class="actions">
+        <a href="https://wa.me/972555694082?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%A4%D7%95%D7%A0%D7%94%20%D7%93%D7%A8%D7%9A%20%D7%90%D7%AA%D7%A8%20%D7%9E%D7%97%D7%95%D7%9C%D7%9C%20%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%95%D7%AA%20%D7%94%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D%20%D7%95%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A9%D7%90%D7%95%D7%9C%20%D7%A9%D7%90%D7%9C%D7%94." target="_blank" rel="noopener">שליחת הודעה בוואטסאפ</a>
+      </div>
+    </section>
+
+    <section class="panel legal" id="privacy" aria-labelledby="privacyTitle">
+      <h2 id="privacyTitle">מדיניות פרטיות</h2>
+      <p>בקצרה: <strong>הנתונים שאתם מזינים במחולל לא נשמרים ולא נשלחים לשום שרת.</strong> התוכנית מחושבת אצלכם בדפדפן, ואין באתר הרשמה, חשבון משתמש או תשלום מקוון.</p>
+      <ul class="tight">
+        <li><strong>נתוני המחולל:</strong> הרמה, הזמנים, ימי האימון ושאר הפרטים שאתם מזינים נשארים במכשיר שלכם בלבד. הם עוברים אלינו רק אם אתם לוחצים בעצמכם על כפתור וואטסאפ ושולחים את ההודעה המוכנה — ואז הם חלק מהשיחה בוואטסאפ, כמו כל הודעה שאתם שולחים.</li>
+        <li><strong>תשלום:</strong> התשלום על בדיקה אישית או חבילת פרימיום נעשה מחוץ לאתר, בביט או ב־PayBox, ואישור התשלום נשלח בוואטסאפ. האתר לא מקבל ולא שומר פרטי אשראי.</li>
+        <li><strong>עוגיות ופרסום:</strong> באתר עשויות להופיע פרסומות של צדדים שלישיים, ובהם Google. ספקים חיצוניים כאלה, ובהם Google, עשויים להשתמש בעוגיות (cookies) או במזהים דומים כדי להציג פרסומות על בסיס ביקורים קודמים שלכם באתר זה או באתרים אחרים — כלומר פרסום מותאם אישית.</li>
+        <li><strong>ביטול פרסום מותאם:</strong> אפשר לבטל פרסום מותאם אישית של Google בהגדרות המודעות של Google: <a href="https://adssettings.google.com/" target="_blank" rel="noopener">adssettings.google.com</a>. מידע נוסף על האופן שבו Google משתמשת בנתונים לפרסום נמצא כאן: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>. אפשר גם לחסום או למחוק עוגיות בהגדרות הדפדפן שלכם.</li>
+        <li><strong>קישורים חיצוניים:</strong> קישורים לוואטסאפ ולאתרים אחרים כפופים למדיניות הפרטיות של אותם שירותים.</li>
+      </ul>
+      <p>שאלות על פרטיות אפשר לשלוח בוואטסאפ למספר <span class="num">055-569-4082</span>. המדיניות עשויה להתעדכן מעת לעת; הגרסה שמופיעה כאן היא העדכנית.</p>
+    </section>
+
+    <section class="panel legal" id="terms" aria-labelledby="termsTitle">
+      <h2 id="termsTitle">תנאי שימוש</h2>
+      <ul class="tight">
+        <li><strong>מידע כללי, לא ייעוץ אישי:</strong> התוכניות והמדריכים באתר הם הכוונה כללית לכושר וריצה. הם אינם תחליף למאמן אישי, לרופא או לטיפול רפואי, ואינם מבטיחים מעבר של יום סיירות, קבלה ליחידה כלשהי או תוצאה מסוימת במירוץ.</li>
+        <li><strong>אחריות המתאמן:</strong> האימון הוא באחריותכם. התאימו את העומס למצבכם, עצרו אם מופיע כאב חד, נפיחות, צליעה או כאב בחזה, ופנו לבדיקה רפואית כשצריך. אם יש לכם מגבלה רפואית, התייעצו עם רופא לפני תחילת תוכנית חדשה.</li>
+        <li><strong>המחולל חינמי:</strong> השימוש במחולל ובמדריכים באתר חינמי ואינו דורש הרשמה. מותר להוריד ולהעתיק את התוכנית האישית שלכם לשימושכם האישי.</li>
+        <li><strong>מסלולים בתשלום:</strong> בדיקה אישית בוואטסאפ עולה 30 ₪ וחבילת הפרימיום (מדריך PDF מלא + בדיקה אישית) עולה 49 ₪, בתשלום חד־פעמי בביט או ב־PayBox למספר <span class="num">055-569-4082</span>. ה־PDF והבדיקה נשלחים בוואטסאפ לאחר אישור התשלום, כמפורט באזור המחירים למעלה; המועד המדויק יאושר בצ׳אט לפני התשלום. אין להפיץ את קובץ הפרימיום לאחרים.</li>
+        <li><strong>פרסומות וחסויות:</strong> באתר עשויות להופיע פרסומות מסומנות של מפרסמים חיצוניים. התוכן של פרסומת הוא באחריות המפרסם, והופעתה אינה המלצה על המוצר או השירות.</li>
+        <li><strong>שינויים:</strong> תוכן האתר, המחירים והתנאים עשויים להשתנות מעת לעת. מחיר שסוכם בצ׳אט לפני תשלום הוא המחיר שיחול על אותה רכישה.</li>
+      </ul>
+    </section>
   </div>
 
-  <footer>התוכנית היא הכוונה כללית, לא תחליף למאמן או לרופא. כאב חד, נפיחות, צליעה או כאב בחזה — עוצרים ונבדקים.</footer>
+  <footer>
+    <nav class="site-nav" aria-label="קישורי אתר">
+      <a href="#about">אודות</a>
+      <a href="#guides">מדריכים</a>
+      <a href="#pricing">מחירים</a>
+      <a href="#contact">יצירת קשר</a>
+      <a href="#privacy">מדיניות פרטיות</a>
+      <a href="#terms">תנאי שימוש</a>
+    </nav>
+    התוכנית היא הכוונה כללית, לא תחליף למאמן או לרופא. כאב חד, נפיחות, צליעה או כאב בחזה — עוצרים ונבדקים.
+  </footer>
 </main>
 
 <div class="sticky-wa" aria-label="חבילת פרימיום">
