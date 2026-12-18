@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kfir764-bot.github.io/yom-sayarot-training-plan/sitemap.xml
